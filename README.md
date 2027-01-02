@@ -1,9 +1,13 @@
-# Just the Voice
+# TREKMAX
 
-Plays only the voice of a song: the instruments are removed on your own computer, then reverb and echo make it sound beautiful.
+Plays only the voice of a song. The instruments are removed on your own computer, and then reverb, echo and other effects make the voice sound beautiful.
 
-Get the newest version under **Releases**.
+### [⬇ Download the newest version](https://github.com/Quatro62/TREKMAX-releases/releases/latest)
 
-**Mac (Apple Silicon):** open the `.dmg` and drag Just the Voice into Applications. The first time, macOS may say it can't check the app. Open System Settings, Privacy & Security, and choose Open Anyway. On its first start the app downloads its voice AI once, about 1.8 GB.
+On that page, pick **Download for Mac** or **Download for Windows**. After that the app updates itself through "Check for update".
 
-**Windows 10 or 11:** run `Just-the-Voice-Setup-….exe`. Windows may say it protected your PC: choose More info, then Run anyway. On Windows, songs are made by the processor for now, which is slow.
+**Mac (Apple Silicon):** open the file and drag TREKMAX into Applications. The first time, macOS may say it can't check the app: open System Settings, Privacy & Security, and choose Open Anyway.
+
+**Windows 10 or 11:** run the file. Windows may say it protected your PC: choose More info, then Run anyway. Songs take longer to make on Windows for now.
+
+On its first start the app downloads its voice AI once, about 1.8 GB.
